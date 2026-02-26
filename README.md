@@ -1,6 +1,6 @@
 # Credit Card Churn Prediction
 
-<img src="images/churn.jpg">
+
 👉 [Customer Churn Prediction Web App](https://customer-churn-prediction-credit-card.onrender.com)
 
 # 1. Description
