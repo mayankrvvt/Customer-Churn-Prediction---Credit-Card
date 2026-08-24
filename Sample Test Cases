@@ -1,0 +1,48 @@
+🔴 Test Case 1 — Likely to Churn
+
+Enter these values into your form:
+
+Input	Value
+Customer age -	45
+Gender -	F
+Dependent count -	3
+Education level - 	Graduate
+Marital status -	Married
+Income category - 	$40K - $60K
+Card category	 - Blue
+Months on book - 	36
+Total relationship count - 	3
+Months inactive in last 12 months - 	3
+Contacts count in last 12 months - 	6
+Credit limit	- 2,500
+Total revolving balance - 	500
+Total amount change - 	0.20
+Total transaction amount -	800
+Total transaction count	- 20
+Total count change- 	0.10
+Average utilization ratio - 	0.02
+
+
+🟢 Test Case 2 — Likely NOT to Churn
+
+Now test a customer with strong engagement:
+
+Input	Value
+Customer age - 	42
+Gender - 	M
+Dependent count - 	2
+Education level	 - Graduate
+Marital status - 	Married
+Income category - 	$80K - $120K
+Card category - 	Blue
+Months on book	 - 48
+Total relationship count	 - 6
+Months inactive in last 12 months - 	0
+Contacts count in last 12 months	 - 1
+Credit limit - 	12,000
+Total revolving balance -  	5,500
+Total amount change - 	1.10
+Total transaction amount	 - 7,500
+Total transaction count	 - 80
+Total count change - 	1.05
+Average utilization ratio	 - 0.45
