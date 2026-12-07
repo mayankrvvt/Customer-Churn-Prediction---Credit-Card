@@ -195,3 +195,6 @@ The dataset was collected from kaggle.
 Link: https://www.kaggle.com/datasets/sakshigoyal7/credit-card-customers?sort=votes
 
 
+
+## Project Attribution
+Original project by Arnav Rana. Maintained by Mayank Rawat.
